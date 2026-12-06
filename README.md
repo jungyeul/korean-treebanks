@@ -50,5 +50,4 @@ The annotation framework is being refined through linguistic review. Guidelines,
 ## Related resources
 
 - [Korean UD dependency relation reference](https://jungyeul.github.io/k-ud-deprel/)
-- [ownvoy/k-ud — KLUE-to-UD conversion materials](https://github.com/ownvoy/k-ud)
 - [Universal Dependencies](https://universaldependencies.org/)
