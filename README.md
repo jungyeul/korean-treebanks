@@ -21,6 +21,10 @@ The annotation distinguishes clauses selected as arguments from clauses modifyin
 
 Conversion decisions record their source analysis and evidence. Structural decisions and the certainty of a particular dictionary sense or frame are tracked independently. Source analyses adopted after review are retained with their grammatical functions and hierarchy.
 
+Constituency annotation guidelines:
+
+**[Korean constituency guidelines](https://jungyeul.github.io/k-constituency-harmonisation/)** (Written in Korean)
+
 ## Revised dependency structure and relations
 
 Dependency review examines both the attachment of a dependent and the relation it bears to its head. Current work includes the following areas.
@@ -33,7 +37,7 @@ Dependency review examines both the attachment of a dependent and the relation i
 
 The project's dependency relation reference is available here.
 
-**[Korean UD dependency relations](https://jungyeul.github.io/k-ud-deprel/)**
+**[Korean UD dependency relations](https://jungyeul.github.io/k-ud-deprel/)** (Written in Korean)
 
 ## Dictionary-grounded argument structure
 
@@ -49,5 +53,5 @@ The annotation framework is being refined through linguistic review. Guidelines,
 
 ## Related resources
 
-- [Korean UD dependency relation reference](https://jungyeul.github.io/k-ud-deprel/)
+- [Korean UD dependency relation reference](https://jungyeul.github.io/k-ud-deprel/) (Written in Korean)
 - [Universal Dependencies](https://universaldependencies.org/)
