@@ -57,9 +57,3 @@ The annotation framework is being refined through linguistic review. Guidelines,
 
 - [Korean UD dependency relation reference](https://jungyeul.github.io/k-ud-deprel/) (Written in Korean)
 - [Universal Dependencies](https://universaldependencies.org/)
-
-<!-- website-maintenance -->
-
-## Website
-
-Edit the English and Korean READMEs, then run `python3 scripts/build_site.py` to regenerate the two web pages. GitHub Pages serves `main` / `(root)`; no package installation or build workflow is required.
