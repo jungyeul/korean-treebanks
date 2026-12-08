@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Rebooting Korean Treebanks</title>
+<meta name="description" content="A shared annotation framework for Korean constituency and dependency treebanks, grounded in predicate argument structure.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://jungyeul.github.io/korean-treebanks/index.en.html">
+<link rel="alternate" hreflang="ko" href="https://jungyeul.github.io/korean-treebanks/">
+<link rel="alternate" hreflang="en" href="https://jungyeul.github.io/korean-treebanks/index.en.html">
+<link rel="alternate" hreflang="x-default" href="https://jungyeul.github.io/korean-treebanks/">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mast"><nav class="shell" aria-label="Main navigation">
+<a class="brand" href="index.en.html">Rebooting Korean Treebanks</a>
+<div class="nav-links"><a href="#treebanks">Treebanks</a><a href="#constituency">Constituency</a><a href="#dependency">Dependency</a><a href="#argument-structure">Argument structure</a></div>
+<div class="language-switch" aria-label="Language"><a href="index.html" lang="ko" hreflang="ko">한국어</a><span lang="en" aria-current="page">English</span></div>
+</nav></header>
+<main class="shell" id="main">
+<div class="hero">
+<p class="eyebrow">Korean constituency and dependency resources</p>
+<h1>Rebooting Korean Treebanks</h1>
+<p>Rebooting Korean Treebanks brings Korean constituency and dependency treebanks into a shared annotation framework. The project harmonizes constituency structures and revisits dependency structures and dependency relation labels (<code>deprels</code>).</p>
+<div class="guide-links"><a href="https://jungyeul.github.io/k-constituency-harmonisation/">Korean constituency guidelines</a><a href="https://jungyeul.github.io/k-ud-deprel/">Korean UD dependency relations</a><span class="language-note">Both guidelines are written in Korean.</span></div>
+</div>
+<section class="section" id="treebanks" aria-labelledby="heading-treebanks">
+<h2 id="heading-treebanks">Treebanks in scope</h2>
+<div class="table-frame" tabindex="0" role="region" aria-label="Treebanks in scope">
+<table><thead><tr><th scope="col">Representation</th><th scope="col">Treebanks</th><th scope="col">Direction</th></tr></thead><tbody>
+<tr><th scope="row">Constituency</th><td>Penn Korean Treebank, KAIST Treebank, Sejong Treebank, and constituency trees converted from KLUE</td><td>Harmonize phrase structure, syntactic categories, and grammatical functions.</td></tr>
+<tr><th scope="row">Dependency</th><td>Korean treebanks in Universal Dependencies and KLUE-DP</td><td>Re-examine heads, attachment, argument structure, and dependency relations.</td></tr>
+</tbody></table></div>
+<p>The repository hosts project documentation and annotation decisions. Treebank and dictionary data are maintained separately.</p>
+</section>
+<section class="section" id="constituency" aria-labelledby="heading-constituency">
+<h2 id="heading-constituency">Harmonized constituency structure</h2>
+<p>Penn Korean provides the reference framework for constituency harmonization. Source analyses are examined alongside the original sentence, predicate argument structure, grammatical functions, hierarchy, and word order.</p>
+<p>The annotation distinguishes clauses selected as arguments from clauses modifying an overt nominal head. Pure nominalized clauses receive an external function on <code>S</code>, including <code>S-SBJ</code>, <code>S-OBJ</code>, and <code>S-COMP</code>. An overt nominal head retains its <code>NP</code> structure.</p>
+<p>Conversion decisions record their source analysis and evidence. Structural decisions and the certainty of a particular dictionary sense or frame are tracked independently. Source analyses adopted after review are retained with their grammatical functions and hierarchy.</p>
+<p>Constituency annotation guidelines:</p>
+<p><strong><a href="https://jungyeul.github.io/k-constituency-harmonisation/">Korean constituency guidelines</a></strong> (Written in Korean)</p>
+</section>
+<section class="section" id="dependency" aria-labelledby="heading-dependency">
+<h2 id="heading-dependency">Revised dependency structure and relations</h2>
+<p>Dependency review examines both the attachment of a dependent and the relation it bears to its head. Current work includes the following areas.</p>
+<ul>
+<li>Correct word-spacing and token-boundary errors, with alignment to the preceding annotation.</li>
+<li>Record morphological segmentation in the third CoNLL-U column. For example, the analysis of <code>눈물을</code> is <code>눈물+을</code>.</li>
+<li>Review subject and topic constructions, objects and recipients, predicate complements, coordination, ellipsis, quotation, and nominal and clausal modifiers.</li>
+<li>In the current KLUE review scheme, use the final coordinated clause&#x27;s predicate as the sentence root. Standard UD uses the first conjunct as the coordination head. This project decision and its validation consequences are recorded explicitly.</li>
+<li>Retain unresolved interpretations with <code>ReviewNote</code> and candidate relations so that linguists can review the analysis.</li>
+</ul>
+<p>The project&#x27;s dependency relation reference is available here.</p>
+<p><strong><a href="https://jungyeul.github.io/k-ud-deprel/">Korean UD dependency relations</a></strong> (Written in Korean)</p>
+</section>
+<section class="section" id="argument-structure" aria-labelledby="heading-argument-structure">
+<h2 id="heading-argument-structure">Dictionary-grounded argument structure</h2>
+<p>Predicate and argument decisions begin with the supplied dictionaries. Verbs and adjectives are checked by lemma, entry, sense, frame, subsense, and argument. Lemma recovery and the distinction between lexical and auxiliary uses are examined before an item is treated as absent from a dictionary.</p>
+<p>Each argument retains its variable, semantic role, and selectional restriction. For example, one subsense of <code>가결하다</code> specifies <code>X = AGT (Agent), 단체</code> and <code>Y = THM (Theme), 추상적대상(법률|의안|안건|-안)</code>. These restrictions belong to that predicate and subsense.</p>
+<p>Annotation decisions link the treebank analysis to dictionary evidence. Reviewed treebank examples are also linked back to dictionary entries with their source, split, sentence identifier, predicate position, and argument spans. Original dictionary entries and examples are preserved, and added examples record sense certainty and any prediction made after dictionary lookup.</p>
+</section>
+<section class="section" id="review" aria-labelledby="heading-review">
+<h2 id="heading-review">Review and documentation</h2>
+<p>The annotation framework is being refined through linguistic review. Guidelines, conversion decisions, ambiguity types, and validation results are documented as the project develops. Review examples show the full sentence and the dependency relations relevant to the question under discussion.</p>
+</section>
+<section class="section" id="resources" aria-labelledby="heading-resources">
+<h2 id="heading-resources">Related resources</h2>
+<ul>
+<li><a href="https://jungyeul.github.io/k-ud-deprel/">Korean UD dependency relation reference</a> (Written in Korean)</li>
+<li><a href="https://universaldependencies.org/">Universal Dependencies</a></li>
+</ul>
+</section>
+</main>
+<footer><div class="shell footer-inner"><span>Korean constituency and dependency annotation</span><div><a href="https://github.com/jungyeul/korean-treebanks">GitHub</a><a href="https://github.com/jungyeul/korean-treebanks/blob/main/README.md">Project documentation</a></div></div></footer>
+</body>
+</html>

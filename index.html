@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>한국어 트리뱅크 통합</title>
+<meta name="description" content="한국어 구구조·의존구조 트리뱅크의 통합 주석 체계와 사전 기반 판정.">
+<meta name="color-scheme" content="light">
+<link rel="canonical" href="https://jungyeul.github.io/korean-treebanks/">
+<link rel="alternate" hreflang="ko" href="https://jungyeul.github.io/korean-treebanks/">
+<link rel="alternate" hreflang="en" href="https://jungyeul.github.io/korean-treebanks/index.en.html">
+<link rel="alternate" hreflang="x-default" href="https://jungyeul.github.io/korean-treebanks/">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+<header class="mast"><nav class="shell" aria-label="주 메뉴">
+<a class="brand" href="index.html">Rebooting Korean Treebanks</a>
+<div class="nav-links"><a href="#treebanks">트리뱅크</a><a href="#constituency">구구조</a><a href="#dependency">의존구조</a><a href="#argument-structure">사전·논항구조</a></div>
+<div class="language-switch" aria-label="언어"><span lang="ko" aria-current="page">한국어</span><a href="index.en.html" lang="en" hreflang="en">English</a></div>
+</nav></header>
+<main class="shell" id="main">
+<div class="hero">
+<p class="eyebrow">Rebooting Korean Treebanks</p>
+<h1>한국어 트리뱅크 통합</h1>
+<p>Rebooting Korean Treebanks는 한국어 구구조·의존구조 트리뱅크를 공통 주석 체계로 다시 정리하는 프로젝트입니다. 구구조 트리뱅크는 통합 구구조로 정비하고, 의존구조 트리뱅크는 의존구조와 의존관계 표지(<code>deprel</code>)를 재검토·재정의합니다.</p>
+<div class="guide-links"><a href="https://jungyeul.github.io/k-constituency-harmonisation/">한국어 통합 구구조 지침</a><a href="https://jungyeul.github.io/k-ud-deprel/">한국어 UD 의존관계 안내</a></div>
+</div>
+<section class="section" id="treebanks" aria-labelledby="heading-treebanks">
+<h2 id="heading-treebanks">대상 트리뱅크</h2>
+<div class="table-frame" tabindex="0" role="region" aria-label="대상 트리뱅크">
+<table><thead><tr><th scope="col">구조</th><th scope="col">트리뱅크</th><th scope="col">정비 방향</th></tr></thead><tbody>
+<tr><th scope="row">구구조</th><td>펜 한국어 트리뱅크, 카이스트 트리뱅크, 세종 트리뱅크, KLUE에서 변환한 구구조 트리뱅크</td><td>구구조, 통사 범주, 문법 기능을 공통 체계로 통합합니다.</td></tr>
+<tr><th scope="row">의존구조</th><td>Universal Dependencies에 수록된 한국어 트리뱅크, KLUE-DP</td><td>중심어, 부착, 논항구조, 의존관계를 재검토합니다.</td></tr>
+</tbody></table></div>
+<p>이 저장소에는 프로젝트 문서와 주석 판정 내용을 정리합니다. 트리뱅크와 사전 데이터는 별도로 관리합니다.</p>
+</section>
+<section class="section" id="constituency" aria-labelledby="heading-constituency">
+<h2 id="heading-constituency">구구조 통합</h2>
+<p>통합 구구조의 기준은 Penn Korean입니다. 원본 분석과 문맥, 술어의 논항구조, 문법 기능, 계층, 어순을 함께 확인해 구조를 판정합니다.</p>
+<p>술어가 선택하는 문장 논항과 실제 명사 핵을 수식하는 절을 구별합니다. 순수 명사화절의 외부 기능은 <code>S-SBJ</code>, <code>S-OBJ</code>, <code>S-COMP</code> 등으로 표시하고, 실제 명사 핵이 있는 경우에는 해당 <code>NP</code> 구조를 보존합니다.</p>
+<p>변환 판정에는 원본 분석과 근거를 남깁니다. 구조 판정의 완료 여부와 특정 사전 어의·문형의 확정 여부를 별도로 기록하며, 검토를 거쳐 채택한 원본 분석의 문법 기능과 계층을 유지합니다.</p>
+<p>통합 구구조 주석 지침:</p>
+<p><strong><a href="https://jungyeul.github.io/k-constituency-harmonisation/">한국어 통합 구구조 지침</a></strong></p>
+</section>
+<section class="section" id="dependency" aria-labelledby="heading-dependency">
+<h2 id="heading-dependency">의존구조와 deprel 재정의</h2>
+<p>의존구조 검토에서는 의존소가 어느 중심어에 붙는지와 어떤 의존관계를 맺는지를 함께 확인합니다. 현재 다음 내용을 정리하고 있습니다.</p>
+<ul>
+<li>띄어쓰기와 어절 경계의 오류를 교정하고, 이전 주석과의 대응을 기록합니다.</li>
+<li>형태소 분석은 CoNLL-U의 세 번째 열에 기록합니다. 예를 들어 <code>눈물을</code>의 분석은 <code>눈물+을</code>입니다.</li>
+<li>주어·주제, 목적어·수령자, 서술 보어, 병렬·생략, 인용, 명사·절 수식의 구조와 관계를 검토합니다.</li>
+<li>현재 KLUE 검토안에서는 병렬문의 마지막 절 서술어를 문장 전체의 핵으로 삼습니다. 표준 UD는 첫 접속항을 접속구조의 핵으로 삼습니다. 이 프로젝트의 판정과 검증 결과를 명시적으로 기록합니다.</li>
+<li>해석이 확정되지 않은 사례에는 <code>ReviewNote</code>와 후보 관계를 남겨 언어학자가 검토할 수 있도록 합니다.</li>
+</ul>
+<p>프로젝트의 의존관계 참고 페이지는 다음과 같습니다.</p>
+<p><strong><a href="https://jungyeul.github.io/k-ud-deprel/">한국어 UD 의존관계 안내</a></strong></p>
+</section>
+<section class="section" id="argument-structure" aria-labelledby="heading-argument-structure">
+<h2 id="heading-argument-structure">사전 기반 논항구조 판정</h2>
+<p>술어와 논항구조를 판정할 때에는 입력 사전을 먼저 조회합니다. 동사와 형용사를 표제어·항목·어의·문형·하위 의미·논항 단위로 확인하며, 사전 부재를 판단하기 전에 원형 복원과 본용언·보조용언 구별을 점검합니다.</p>
+<p>각 논항에는 변수, 의미역, 선택 제약을 함께 보존합니다. 예를 들어 <code>가결하다</code>의 한 하위 의미에는 <code>X = AGT(행위주), 단체</code>와 <code>Y = THM(대상), 추상적대상(법률|의안|안건|-안)</code>이 한 쌍으로 기록되어 있습니다. 선택 제약은 해당 술어와 하위 의미에 연결해 읽습니다.</p>
+<p>트리뱅크 판정에는 사전 근거를 연결합니다. 검토한 문장은 사전 예문 항목에도 출처·split·문장 ID·술어 위치·논항 범위와 함께 연결합니다. 원래 사전 항목과 예문을 보존하고, 추가 예문에는 어의 확정도와 사전 조회 후 예측한 상태를 구분해 기록합니다.</p>
+</section>
+<section class="section" id="review" aria-labelledby="heading-review">
+<h2 id="heading-review">검토와 문서화</h2>
+<p>주석 체계는 언어학적 검토를 통해 다듬고 있습니다. 지침, 변환 판정, 모호성 유형, 검증 결과를 프로젝트의 진행에 맞춰 문서화합니다. 검토 예문에는 전체 문장과 해당 쟁점에 관련된 의존관계를 제시합니다.</p>
+</section>
+<section class="section" id="resources" aria-labelledby="heading-resources">
+<h2 id="heading-resources">관련 자료</h2>
+<ul>
+<li><a href="https://jungyeul.github.io/k-ud-deprel/">한국어 UD 의존관계 안내</a></li>
+<li><a href="https://universaldependencies.org/">Universal Dependencies</a></li>
+</ul>
+</section>
+</main>
+<footer><div class="shell footer-inner"><span>한국어 구구조·의존구조 주석 체계</span><div><a href="https://github.com/jungyeul/korean-treebanks">GitHub</a><a href="https://github.com/jungyeul/korean-treebanks/blob/main/README.ko.md">프로젝트 문서</a></div></div></footer>
+</body>
+</html>

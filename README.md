@@ -2,6 +2,8 @@
 
 **English** | [한국어](README.ko.md)
 
+[Project website](https://jungyeul.github.io/korean-treebanks/)
+
 Rebooting Korean Treebanks brings Korean constituency and dependency treebanks into a shared annotation framework. The project harmonizes constituency structures and revisits dependency structures and dependency relation labels (`deprels`).
 
 ## Treebanks in scope
@@ -55,3 +57,9 @@ The annotation framework is being refined through linguistic review. Guidelines,
 
 - [Korean UD dependency relation reference](https://jungyeul.github.io/k-ud-deprel/) (Written in Korean)
 - [Universal Dependencies](https://universaldependencies.org/)
+
+<!-- website-maintenance -->
+
+## Website
+
+Edit the English and Korean READMEs, then run `python3 scripts/build_site.py` to regenerate the two web pages. GitHub Pages serves `main` / `(root)`; no package installation or build workflow is required.
