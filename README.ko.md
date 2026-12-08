@@ -57,9 +57,3 @@ Rebooting Korean Treebanks는 한국어 구구조·의존구조 트리뱅크를 
 
 - [한국어 UD 의존관계 안내](https://jungyeul.github.io/k-ud-deprel/)
 - [Universal Dependencies](https://universaldependencies.org/)
-
-<!-- website-maintenance -->
-
-## 웹사이트
-
-한국어·영어 README를 수정한 뒤 `python3 scripts/build_site.py`를 실행하면 두 언어의 웹페이지를 다시 생성합니다. GitHub Pages는 `main` / `(root)`에서 제공합니다. 별도의 패키지 설치나 빌드 워크플로는 필요하지 않습니다.
