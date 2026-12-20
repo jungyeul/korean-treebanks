@@ -39,7 +39,7 @@ Rebooting Korean Treebanks는 한국어 구구조·의존구조 트리뱅크를 
 
 프로젝트의 의존관계 참고 페이지는 다음과 같습니다.
 
-**[한국어 UD 의존관계 안내](https://jungyeul.github.io/k-ud-deprel/)**
+**[한국어 UD 의존관계 안내](https://jungyeul.github.io/k-deprel/)**
 
 ## 사전 기반 논항구조 판정
 
@@ -55,5 +55,5 @@ Rebooting Korean Treebanks는 한국어 구구조·의존구조 트리뱅크를 
 
 ## 관련 자료
 
-- [한국어 UD 의존관계 안내](https://jungyeul.github.io/k-ud-deprel/)
+- [한국어 UD 의존관계 안내](https://jungyeul.github.io/k-deprel/)
 - [Universal Dependencies](https://universaldependencies.org/)

@@ -9,7 +9,7 @@ SITE = 'https://jungyeul.github.io/korean-treebanks/'
 REPO = 'https://github.com/jungyeul/korean-treebanks'
 GUIDES = [('https://jungyeul.github.io/k-constituency-harmonisation/',
            '한국어 통합 구구조 지침', 'Korean constituency guidelines'),
-          ('https://jungyeul.github.io/k-ud-deprel/',
+          ('https://jungyeul.github.io/k-deprel/',
            '한국어 UD 의존관계 안내', 'Korean UD dependency relations')]
 SECTIONS = [
     ('treebanks', '대상 트리뱅크', 'Treebanks in scope'),

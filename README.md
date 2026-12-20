@@ -39,7 +39,7 @@ Dependency review examines both the attachment of a dependent and the relation i
 
 The project's dependency relation reference is available here.
 
-**[Korean UD dependency relations](https://jungyeul.github.io/k-ud-deprel/)** (Written in Korean)
+**[Korean UD dependency relations](https://jungyeul.github.io/k-deprel/)** (Written in Korean)
 
 ## Dictionary-grounded argument structure
 
@@ -55,5 +55,5 @@ The annotation framework is being refined through linguistic review. Guidelines,
 
 ## Related resources
 
-- [Korean UD dependency relation reference](https://jungyeul.github.io/k-ud-deprel/) (Written in Korean)
+- [Korean UD dependency relation reference](https://jungyeul.github.io/k-deprel/) (Written in Korean)
 - [Universal Dependencies](https://universaldependencies.org/)
